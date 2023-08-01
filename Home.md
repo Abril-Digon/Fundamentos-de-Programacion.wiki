@@ -4,7 +4,7 @@
 * Desarrollar programas que contengan tipos abstractos de datos y estructuras de datos externas.
 * Desarrollo orientado a objetos.
 
-## 1. Programa de la Materia
+## Programa de la Materia
 
 ### Unidad 0: REPASO DEL LENGUAJE JAVA Y EL ENTORNO ECLIPSE
 * Repaso de los conceptos relacionados a la Programación Orientada a Objetos en Java utilizando Eclipse.
